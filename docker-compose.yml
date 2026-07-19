@@ -1,0 +1,14 @@
+services:
+  laundry-hub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: iith-laundry-hub
+    ports:
+      - "5000:5000"
+    volumes:
+      - laundry-db-data:/app/server/data
+    restart: unless-stopped
+
+volumes:
+  laundry-db-data:

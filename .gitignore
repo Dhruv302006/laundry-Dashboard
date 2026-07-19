@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# SQLite Databases & Local Storage
+*.db
+*.db-journal
+server/data/

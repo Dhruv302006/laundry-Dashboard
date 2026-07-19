@@ -1,0 +1,17 @@
+{
+  "name": "iith-laundry-backend",
+  "version": "1.0.0",
+  "description": "Backend API Server for IITH Laundry Hub",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "iith-laundry-dashboard": "file:..",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
